@@ -1,0 +1,42 @@
+:host {
+  display: block;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+main {
+  padding: 1rem;
+}
+
+header,
+footer {
+  padding: 1rem;
+  border-bottom: 1px solid #ddd;
+}
+
+footer {
+  border-bottom: 0;
+  border-top: 1px solid #ddd;
+  margin-top: 1rem;
+}
+
+/* NAV */
+nav {
+  display: flex;
+  gap: 16px;
+  margin-top: 8px;
+}
+
+nav a {
+  color: #1e40af;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+nav a.active {
+  color: #b45309;
+  font-weight: 800;
+}
